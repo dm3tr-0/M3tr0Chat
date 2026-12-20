@@ -8,7 +8,7 @@
 
 **Анонимный P2P мессенджер на python через Tor**
 
-[Website](https://messsenger.dm3tr0.ru/) · [Bridges](#tor-bridges) · [Download](#-installation)
+[Website](https://messenger.dm3tr0.ru/) · [Bridges](#tor-bridges) · [Download](#-installation)
 
 </div>
 
