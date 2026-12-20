@@ -1,12 +1,28 @@
-# <img width="64" height="64" alt="aed45d8a-1488-41e0-9560-e678ac9894b5-4" src="https://github.com/user-attachments/assets/eb47f464-8846-4f3b-b304-79fb3579fefa" /> M3tr0Chat — Анонимный P2P мессенджер через Tor
+<div align="center">
+
+<img alt="aed45d8a-1488-41e0-9560-e678ac9894b5-4" src="https://github.com/user-attachments/assets/eb47f464-8846-4f3b-b304-79fb3579fefa" width="128" height="128">
+
+# M3tr0Chat
+[![GitHub license](https://img.shields.io/github/license/dm3tr-0/M3tr0Chat)](https://github.com/dm3tr-0/M3tr0Chat/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/dm3tr-0/M3tr0Chat)](https://github.com/dm3tr-0/M#tr0Chat/stargazers)
+
+**Анонимный P2P мессенджер на python через Tor**
+
+[Website](https://m3tr0chat.dm3tr0.ru/) · [Bridges](#) · [Download](#-installation)
+
+</div>
+
+---
+
+
 > ⚠️ **Важно:** Это экспериментальный проект. Не используйте для передачи критически важных данных без аудита кода.
 
 > ⚠️ **P.S.:** бинарники тора взяты с [официального сайта](https://www.torproject.org/download/tor/)
 
 M3tr0Chat — децентрализованный мессенджер с архитектурой «пользователь-пользователь» (P2P). Весь трафик маршрутизируется через сеть Tor, нет центральных серверов, переписки хранятся только локально.
 
-<img width="48" height="71" alt="tor_logo" src="https://github.com/user-attachments/assets/656db019-7748-4102-abcb-7031d1d582fd" />
 
+## Tor bridges
 <!-- START_BRIDGES -->
 ```bash
 obfs4 89.106.71.103:41002 5FACF3287F591DDA18C6E6F0ED3E37A4E3A8B5ED cert=tTxcqz60WtV0aLWWB+FZv8+YsVFgpJ6JZCNvRyhhwsCB73spDNEQNsw8tQwEFlPGQXvUeA
